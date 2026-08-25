@@ -6,7 +6,12 @@
 
 /*
  * D-GAS Energy design system.
- * Palette derived from the brand logo: deep navy, royal blue, signal red.
+ * Palette derived from the brand logo:
+ *   - Deep navy (#0B1A3B) — primary dark, header backgrounds
+ *   - Royal blue (#1D4ED8) — logo flame, primary actions
+ *   - Bright blue (#3B82F6) — secondary interactive
+ *   - Signal red (#DC2626) — "GAS" text, accent/CTA
+ *   - Silver (#94A3B8) — subtle UI elements
  */
 
 @theme inline {
@@ -62,50 +67,58 @@
 :root {
   --radius: 0.5rem;
 
-  --navy-deep: oklch(0.19 0.075 262);
-  --navy: oklch(0.27 0.095 261);
-  --navy-foreground: oklch(0.98 0.005 250);
-  --brand: oklch(0.5 0.18 259);
-  --brand-light: oklch(0.66 0.16 250);
-  --surface: oklch(0.972 0.008 250);
+  /* ── Logo-derived palette ─────────────────────────── */
+  --navy-deep: #070F24;
+  --navy: #0B1A3B;
+  --navy-foreground: #F1F5F9;
+  --brand: #1D4ED8;
+  --brand-light: #60A5FA;
+  --surface: #F8FAFC;
 
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.25 0.02 260);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.25 0.02 260);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.25 0.02 260);
-  --primary: oklch(0.5 0.18 259);
-  --primary-foreground: oklch(0.99 0.004 250);
-  --secondary: oklch(0.96 0.012 250);
-  --secondary-foreground: oklch(0.27 0.095 261);
-  --muted: oklch(0.965 0.01 250);
-  --muted-foreground: oklch(0.53 0.025 258);
-  --accent: oklch(0.56 0.215 27.5);
-  --accent-foreground: oklch(0.99 0.004 250);
-  --destructive: oklch(0.56 0.215 27.5);
-  --destructive-foreground: oklch(0.99 0.004 250);
-  --border: oklch(0.916 0.014 252);
-  --input: oklch(0.916 0.014 252);
-  --ring: oklch(0.5 0.18 259);
-  --chart-1: oklch(0.5 0.18 259);
-  --chart-2: oklch(0.66 0.16 250);
-  --chart-3: oklch(0.27 0.095 261);
-  --chart-4: oklch(0.56 0.215 27.5);
-  --chart-5: oklch(0.7 0.05 255);
-  --sidebar: oklch(0.98 0.006 250);
-  --sidebar-foreground: oklch(0.25 0.02 260);
-  --sidebar-primary: oklch(0.5 0.18 259);
-  --sidebar-primary-foreground: oklch(0.99 0.004 250);
-  --sidebar-accent: oklch(0.96 0.012 250);
-  --sidebar-accent-foreground: oklch(0.27 0.095 261);
-  --sidebar-border: oklch(0.916 0.014 252);
-  --sidebar-ring: oklch(0.5 0.18 259);
+  /* ── Semantic tokens ──────────────────────────────── */
+  --background: #FFFFFF;
+  --foreground: #0F172A;
+  --card: #FFFFFF;
+  --card-foreground: #0F172A;
+  --popover: #FFFFFF;
+  --popover-foreground: #0F172A;
+  --primary: #1D4ED8;
+  --primary-foreground: #F8FAFC;
+  --secondary: #F1F5F9;
+  --secondary-foreground: #0B1A3B;
+  --muted: #F1F5F9;
+  --muted-foreground: #64748B;
+  --accent: #DC2626;
+  --accent-foreground: #FFFFFF;
+  --destructive: #DC2626;
+  --destructive-foreground: #FFFFFF;
+  --border: #E2E8F0;
+  --input: #E2E8F0;
+  --ring: #1D4ED8;
 
-  --gradient-navy: linear-gradient(135deg, oklch(0.19 0.075 262) 0%, oklch(0.3 0.1 260) 60%, oklch(0.36 0.12 256) 100%);
-  --gradient-brand: linear-gradient(120deg, oklch(0.36 0.13 259), oklch(0.55 0.18 252));
-  --shadow-card: 0 1px 2px oklch(0.27 0.095 261 / 0.06), 0 12px 32px -18px oklch(0.27 0.095 261 / 0.35);
-  --shadow-lift: 0 2px 4px oklch(0.27 0.095 261 / 0.06), 0 28px 56px -28px oklch(0.27 0.095 261 / 0.45);
+  /* ── Charts ───────────────────────────────────────── */
+  --chart-1: #1D4ED8;
+  --chart-2: #3B82F6;
+  --chart-3: #0B1A3B;
+  --chart-4: #DC2626;
+  --chart-5: #94A3B8;
+
+  /* ── Sidebar ──────────────────────────────────────── */
+  --sidebar: #F8FAFC;
+  --sidebar-foreground: #0F172A;
+  --sidebar-primary: #1D4ED8;
+  --sidebar-primary-foreground: #F8FAFC;
+  --sidebar-accent: #F1F5F9;
+  --sidebar-accent-foreground: #0B1A3B;
+  --sidebar-border: #E2E8F0;
+  --sidebar-ring: #1D4ED8;
+
+  /* ── Gradients & Shadows ──────────────────────────── */
+  --gradient-navy: linear-gradient(145deg, #070F24 0%, #0B1A3B 40%, #122B5C 100%);
+  --gradient-brand: linear-gradient(120deg, #1D4ED8, #3B82F6);
+  --shadow-card: 0 1px 3px rgba(11,26,59,0.06), 0 10px 28px -12px rgba(11,26,59,0.12);
+  --shadow-lift: 0 4px 6px rgba(11,26,59,0.06), 0 24px 48px -20px rgba(11,26,59,0.18);
+  --shadow-hero: 0 8px 32px rgba(0,0,0,0.25);
 }
 
 @layer base {
@@ -147,7 +160,7 @@
 }
 
 @utility text-gradient-brand {
-  background-image: linear-gradient(100deg, var(--brand-light), oklch(0.82 0.09 245));
+  background-image: linear-gradient(100deg, var(--brand-light), #93C5FD);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -166,14 +179,14 @@
   &:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow-lift);
-    border-color: color-mix(in oklab, var(--brand) 35%, transparent);
+    border-color: color-mix(in srgb, var(--brand) 30%, transparent);
   }
 }
 
 @utility grid-pattern {
   background-image:
-    linear-gradient(to right, color-mix(in oklab, var(--brand) 10%, transparent) 1px, transparent 1px),
-    linear-gradient(to bottom, color-mix(in oklab, var(--brand) 10%, transparent) 1px, transparent 1px);
+    linear-gradient(to right, color-mix(in srgb, var(--brand) 8%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--brand) 8%, transparent) 1px, transparent 1px);
   background-size: 56px 56px;
 }
 
@@ -216,6 +229,74 @@
   }
 }
 
+/* ── Hero Carousel ─────────────────────────────────── */
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: opacity;
+}
+
+.hero-slide[data-active="true"] {
+  opacity: 1;
+  z-index: 1;
+}
+
+.hero-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 8s cubic-bezier(0.25, 0.1, 0.25, 1);
+  transform: scale(1);
+}
+
+.hero-slide[data-active="true"] img {
+  transform: scale(1.08);
+}
+
+.hero-content {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s,
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s;
+}
+
+.hero-content[data-active="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+/* Progress bar for hero slides */
+.hero-progress {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-progress-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 2px;
+  width: 0%;
+  transition: width 0.3s linear;
+}
+
+.hero-progress-fill[data-active="true"] {
+  animation: hero-fill 7s linear forwards;
+}
+
+@keyframes hero-fill {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+
+/* ── Reduced motion ────────────────────────────────── */
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -231,6 +312,10 @@
 
   .reveal {
     opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .hero-slide img {
     transform: none !important;
   }
 }

@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { MapPin, Mail, Phone } from "lucide-react";
+import { MapPin, Mail, Phone, Factory } from "lucide-react";
 import logo from "@/assets/dgas-logo.png";
 
 const primary = [
@@ -22,11 +22,11 @@ export function Footer() {
     <footer className="surface-navy relative overflow-hidden">
       <div className="grid-pattern absolute inset-0 opacity-25" aria-hidden="true" />
       <div className="container-x relative py-16 lg:py-20">
-        <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
+        <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.4fr]">
           <div>
             <img
               src={logo}
-              alt="D-GAS Energy"
+              alt="D-Energy Gas"
               width={220}
               height={64}
               loading="lazy"
@@ -73,18 +73,22 @@ export function Footer() {
               <li className="flex gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
                 <span>
-                  Larkana, Sindh, Pakistan
-                  <br />
-                  <span className="text-white/45">[Add official company address]</span>
+                  <strong>Office:</strong> C.S No: 1466/2-B 1st floor Akbar Shopping centre, Resham Gali Larkana.
+                </span>
+              </li>
+              <li className="flex gap-3">
+                <Factory className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+                <span>
+                  <strong>Plant:</strong> Deh Bunguldero, N55 Larkana Ratodero Road indus Highway Larkana.
                 </span>
               </li>
               <li className="flex gap-3">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
-                <span className="text-white/45">[Add official company email]</span>
+                <span>info@denergygas.com</span>
               </li>
               <li className="flex gap-3">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
-                <span className="text-white/45">[Add official company phone]</span>
+                <span>+92 123 456789</span>
               </li>
             </ul>
           </div>

@@ -19,7 +19,7 @@ const ORG_JSONLD = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "Data Energy (Private) Limited",
-  alternateName: "D-GAS Energy",
+  alternateName: "D-Energy Gas",
   description:
     "Pakistan-based energy company developing modern LPG storage and bottling infrastructure in Larkana, Sindh.",
   foundingDate: "2024-03",
@@ -95,14 +95,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "D-GAS Energy | LPG Storage & Bottling Infrastructure in Pakistan" },
+      { title: "D-Energy Gas | LPG Storage & Bottling Infrastructure in Pakistan" },
       {
         name: "description",
         content:
           "Data Energy (Private) Limited — developing a modern 100 MT LPG storage and bottling plant in Larkana, Sindh, Pakistan.",
       },
       { name: "author", content: "Data Energy (Private) Limited" },
-      { property: "og:site_name", content: "D-GAS Energy" },
+      { property: "og:site_name", content: "D-Energy Gas" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "theme-color", content: "#0f1f45" },
