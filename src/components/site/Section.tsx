@@ -21,7 +21,11 @@ export function SectionLabel({
       )}
     >
       {index ? (
-        <span className={cn("font-mono", tone === "dark" ? "text-white/40" : "text-muted-foreground")}>{index}</span>
+        <span
+          className={cn("font-mono", tone === "dark" ? "text-white/40" : "text-muted-foreground")}
+        >
+          {index}
+        </span>
       ) : null}
       <span className="rule-accent" />
       <span>{children}</span>
@@ -39,6 +43,8 @@ export function SectionHeading({
   as?: "h1" | "h2" | "h3";
 }) {
   return (
-    <Tag className={cn("mt-5 text-3xl font-bold leading-[1.1] sm:text-4xl lg:text-5xl", className)}>{children}</Tag>
+    <Tag className={cn("mt-5 text-3xl font-bold leading-[1.1] sm:text-4xl lg:text-5xl", className)}>
+      {children}
+    </Tag>
   );
 }

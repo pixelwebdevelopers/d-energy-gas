@@ -68,57 +68,57 @@
   --radius: 0.5rem;
 
   /* ── Logo-derived palette ─────────────────────────── */
-  --navy-deep: #070F24;
-  --navy: #0B1A3B;
-  --navy-foreground: #F1F5F9;
-  --brand: #1D4ED8;
-  --brand-light: #60A5FA;
-  --surface: #F8FAFC;
+  --navy-deep: #070f24;
+  --navy: #0b1a3b;
+  --navy-foreground: #f1f5f9;
+  --brand: #1d4ed8;
+  --brand-light: #60a5fa;
+  --surface: #f8fafc;
 
   /* ── Semantic tokens ──────────────────────────────── */
-  --background: #FFFFFF;
-  --foreground: #0F172A;
-  --card: #FFFFFF;
-  --card-foreground: #0F172A;
-  --popover: #FFFFFF;
-  --popover-foreground: #0F172A;
-  --primary: #1D4ED8;
-  --primary-foreground: #F8FAFC;
-  --secondary: #F1F5F9;
-  --secondary-foreground: #0B1A3B;
-  --muted: #F1F5F9;
-  --muted-foreground: #64748B;
-  --accent: #DC2626;
-  --accent-foreground: #FFFFFF;
-  --destructive: #DC2626;
-  --destructive-foreground: #FFFFFF;
-  --border: #E2E8F0;
-  --input: #E2E8F0;
-  --ring: #1D4ED8;
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --popover: #ffffff;
+  --popover-foreground: #0f172a;
+  --primary: #1d4ed8;
+  --primary-foreground: #f8fafc;
+  --secondary: #f1f5f9;
+  --secondary-foreground: #0b1a3b;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #dc2626;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #1d4ed8;
 
   /* ── Charts ───────────────────────────────────────── */
-  --chart-1: #1D4ED8;
-  --chart-2: #3B82F6;
-  --chart-3: #0B1A3B;
-  --chart-4: #DC2626;
-  --chart-5: #94A3B8;
+  --chart-1: #1d4ed8;
+  --chart-2: #3b82f6;
+  --chart-3: #0b1a3b;
+  --chart-4: #dc2626;
+  --chart-5: #94a3b8;
 
   /* ── Sidebar ──────────────────────────────────────── */
-  --sidebar: #F8FAFC;
-  --sidebar-foreground: #0F172A;
-  --sidebar-primary: #1D4ED8;
-  --sidebar-primary-foreground: #F8FAFC;
-  --sidebar-accent: #F1F5F9;
-  --sidebar-accent-foreground: #0B1A3B;
-  --sidebar-border: #E2E8F0;
-  --sidebar-ring: #1D4ED8;
+  --sidebar: #f8fafc;
+  --sidebar-foreground: #0f172a;
+  --sidebar-primary: #1d4ed8;
+  --sidebar-primary-foreground: #f8fafc;
+  --sidebar-accent: #f1f5f9;
+  --sidebar-accent-foreground: #0b1a3b;
+  --sidebar-border: #e2e8f0;
+  --sidebar-ring: #1d4ed8;
 
   /* ── Gradients & Shadows ──────────────────────────── */
-  --gradient-navy: linear-gradient(145deg, #070F24 0%, #0B1A3B 40%, #122B5C 100%);
-  --gradient-brand: linear-gradient(120deg, #1D4ED8, #3B82F6);
-  --shadow-card: 0 1px 3px rgba(11,26,59,0.06), 0 10px 28px -12px rgba(11,26,59,0.12);
-  --shadow-lift: 0 4px 6px rgba(11,26,59,0.06), 0 24px 48px -20px rgba(11,26,59,0.18);
-  --shadow-hero: 0 8px 32px rgba(0,0,0,0.25);
+  --gradient-navy: linear-gradient(145deg, #070f24 0%, #0b1a3b 40%, #122b5c 100%);
+  --gradient-brand: linear-gradient(120deg, #1d4ed8, #3b82f6);
+  --shadow-card: 0 1px 3px rgba(11, 26, 59, 0.06), 0 10px 28px -12px rgba(11, 26, 59, 0.12);
+  --shadow-lift: 0 4px 6px rgba(11, 26, 59, 0.06), 0 24px 48px -20px rgba(11, 26, 59, 0.18);
+  --shadow-hero: 0 8px 32px rgba(0, 0, 0, 0.25);
 }
 
 @layer base {
@@ -160,7 +160,7 @@
 }
 
 @utility text-gradient-brand {
-  background-image: linear-gradient(100deg, var(--brand-light), #93C5FD);
+  background-image: linear-gradient(100deg, var(--brand-light), #93c5fd);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -185,8 +185,16 @@
 
 @utility grid-pattern {
   background-image:
-    linear-gradient(to right, color-mix(in srgb, var(--brand) 8%, transparent) 1px, transparent 1px),
-    linear-gradient(to bottom, color-mix(in srgb, var(--brand) 8%, transparent) 1px, transparent 1px);
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--brand) 8%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--brand) 8%, transparent) 1px,
+      transparent 1px
+    );
   background-size: 56px 56px;
 }
 
@@ -216,17 +224,17 @@
   }
 }
 
-@utility reveal {
+.reveal {
   opacity: 0;
   transform: translateY(24px);
   transition:
     opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
     transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
 
-  &[data-visible="true"] {
-    opacity: 1;
-    transform: none;
-  }
+.reveal[data-visible="true"] {
+  opacity: 1;
+  transform: none;
 }
 
 /* ── Hero Carousel ─────────────────────────────────── */
@@ -291,8 +299,12 @@
 }
 
 @keyframes hero-fill {
-  from { width: 0%; }
-  to { width: 100%; }
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
 }
 
 /* ── Reduced motion ────────────────────────────────── */

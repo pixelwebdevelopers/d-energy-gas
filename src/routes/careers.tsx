@@ -84,13 +84,14 @@ function CareersPage() {
             <SectionHeading>A Company Worth Building With</SectionHeading>
             <div className="mt-6 space-y-5 text-base leading-relaxed text-muted-foreground">
               <p>
-                Data Energy is in its formative years — and that means every person who joins now has the
-                opportunity to shape the culture, the operations and the future of the company.
+                Data Energy is in its formative years — and that means every person who joins now
+                has the opportunity to shape the culture, the operations and the future of the
+                company.
               </p>
               <p>
-                We are looking for professionals who bring experience, initiative and a genuine commitment
-                to doing things properly. In return, we offer purpose, responsibility and the chance to be
-                part of something significant from the very beginning.
+                We are looking for professionals who bring experience, initiative and a genuine
+                commitment to doing things properly. In return, we offer purpose, responsibility and
+                the chance to be part of something significant from the very beginning.
               </p>
             </div>
           </Reveal>
@@ -148,8 +149,8 @@ function CareersPage() {
               </div>
               <h3 className="mt-5 text-lg font-semibold text-navy">Hiring Updates Coming Soon</h3>
               <p className="mx-auto mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
-                We are currently in the development phase. As we move closer to operational readiness,
-                specific roles will be announced here and through our official channels.
+                We are currently in the development phase. As we move closer to operational
+                readiness, specific roles will be announced here and through our official channels.
               </p>
               <p className="mt-6 text-sm text-muted-foreground">
                 Interested?{" "}

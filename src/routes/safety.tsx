@@ -7,12 +7,36 @@ import { CtaBand } from "@/components/site/CtaBand";
 import { ClipboardCheck, Flame, Radio, GraduationCap, FileCheck2, Wrench } from "lucide-react";
 
 const PILLARS = [
-  { icon: Flame, title: "Fire Protection", text: "Fire detection and suppression systems planned across storage and bottling areas." },
-  { icon: Radio, title: "Gas Detection", text: "Monitoring and alarm systems designed to identify leaks early and trigger response." },
-  { icon: ClipboardCheck, title: "Standard Procedures", text: "Documented operating procedures governing receipt, storage, filling and dispatch." },
-  { icon: GraduationCap, title: "Training", text: "Structured training so every team member understands safe handling and emergency roles." },
-  { icon: FileCheck2, title: "Quality Assurance", text: "Cylinder inspection, leak testing and weight verification before any product leaves site." },
-  { icon: Wrench, title: "Preventive Maintenance", text: "Planned inspection and maintenance regimes to keep equipment within safe operating limits." },
+  {
+    icon: Flame,
+    title: "Fire Protection",
+    text: "Fire detection and suppression systems planned across storage and bottling areas.",
+  },
+  {
+    icon: Radio,
+    title: "Gas Detection",
+    text: "Monitoring and alarm systems designed to identify leaks early and trigger response.",
+  },
+  {
+    icon: ClipboardCheck,
+    title: "Standard Procedures",
+    text: "Documented operating procedures governing receipt, storage, filling and dispatch.",
+  },
+  {
+    icon: GraduationCap,
+    title: "Training",
+    text: "Structured training so every team member understands safe handling and emergency roles.",
+  },
+  {
+    icon: FileCheck2,
+    title: "Quality Assurance",
+    text: "Cylinder inspection, leak testing and weight verification before any product leaves site.",
+  },
+  {
+    icon: Wrench,
+    title: "Preventive Maintenance",
+    text: "Planned inspection and maintenance regimes to keep equipment within safe operating limits.",
+  },
 ];
 
 const COMMITMENTS = [
@@ -34,7 +58,8 @@ export const Route = createFileRoute("/safety")({
       { property: "og:title", content: "Safety & Quality | D-GAS Energy" },
       {
         property: "og:description",
-        content: "How D-GAS Energy embeds safety and quality into LPG storage and bottling operations.",
+        content:
+          "How D-GAS Energy embeds safety and quality into LPG storage and bottling operations.",
       },
     ],
   }),

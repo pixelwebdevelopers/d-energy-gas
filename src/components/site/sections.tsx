@@ -39,16 +39,35 @@ export function StatsBand() {
         <div className="grid overflow-hidden rounded-2xl border border-border bg-card shadow-[var(--shadow-lift)] sm:grid-cols-2 lg:grid-cols-4">
           {[
             { label: "Company Incorporated", node: <Counter value={2024} /> },
-            { label: "Designed LPG Capacity", node: <><Counter value={100} /> MT</> },
-            { label: "Industry Leadership Experience", node: <><Counter value={15} suffix="+" /> Years</> },
-            { label: "Strategic Plant Location", node: <span className="text-2xl lg:text-3xl">Larkana, Sindh</span> },
+            {
+              label: "Designed LPG Capacity",
+              node: (
+                <>
+                  <Counter value={100} /> MT
+                </>
+              ),
+            },
+            {
+              label: "Industry Leadership Experience",
+              node: (
+                <>
+                  <Counter value={15} suffix="+" /> Years
+                </>
+              ),
+            },
+            {
+              label: "Strategic Plant Location",
+              node: <span className="text-2xl lg:text-3xl">Larkana, Sindh</span>,
+            },
           ].map((s, i) => (
             <Reveal
               key={s.label}
               delay={i * 90}
               className="border-b border-border p-7 last:border-b-0 sm:odd:border-r sm:[&:nth-last-child(-n+2)]:border-b-0 lg:border-b-0 lg:border-r lg:last:border-r-0 lg:p-9"
             >
-              <div className="font-display text-3xl font-bold leading-none text-navy lg:text-4xl">{s.node}</div>
+              <div className="font-display text-3xl font-bold leading-none text-navy lg:text-4xl">
+                {s.node}
+              </div>
               <div className="mt-3 h-0.5 w-8 bg-accent" />
               <p className="mt-3 text-sm font-medium text-muted-foreground">{s.label}</p>
             </Reveal>
@@ -78,7 +97,9 @@ export function AboutSection({ withCta = true }: { withCta?: boolean }) {
           </div>
           <div className="absolute -bottom-6 -right-2 hidden rounded-xl bg-navy px-7 py-6 text-navy-foreground shadow-[var(--shadow-lift)] sm:block lg:-right-8">
             <p className="font-display text-3xl font-bold">100 MT</p>
-            <p className="mt-1 text-xs uppercase tracking-[0.18em] text-white/60">Designed capacity</p>
+            <p className="mt-1 text-xs uppercase tracking-[0.18em] text-white/60">
+              Designed capacity
+            </p>
           </div>
         </Reveal>
 
@@ -87,29 +108,33 @@ export function AboutSection({ withCta = true }: { withCta?: boolean }) {
           <SectionHeading>Energy Infrastructure Built for Tomorrow</SectionHeading>
           <div className="mt-6 space-y-5 text-base leading-relaxed text-muted-foreground">
             <p>
-              Data Energy (Private) Limited was incorporated in March 2024 under the Securities and Exchange Commission
-              of Pakistan (SECP). The company is focused on developing energy solutions and contributing to Pakistan's
-              growing energy and LPG sector.
+              Data Energy (Private) Limited was incorporated in March 2024 under the Securities and
+              Exchange Commission of Pakistan (SECP). The company is focused on developing energy
+              solutions and contributing to Pakistan's growing energy and LPG sector.
             </p>
             <p>
-              As part of its commitment to supporting the country's energy needs, Data Energy is developing a modern LPG
-              Storage and Bottling Plant in Larkana, Sindh, with a designed capacity of 100 Metric Tons — built with a
-              strong emphasis on safety, quality, operational efficiency and reliability.
+              As part of its commitment to supporting the country's energy needs, Data Energy is
+              developing a modern LPG Storage and Bottling Plant in Larkana, Sindh, with a designed
+              capacity of 100 Metric Tons — built with a strong emphasis on safety, quality,
+              operational efficiency and reliability.
             </p>
             <p>
-              Our objective is dependable LPG infrastructure capable of serving customers and businesses across the
-              region while maintaining high standards of safety and responsible operations.
+              Our objective is dependable LPG infrastructure capable of serving customers and
+              businesses across the region while maintaining high standards of safety and
+              responsible operations.
             </p>
           </div>
           <ul className="mt-8 flex flex-wrap gap-2">
-            {["Integrity", "Innovation", "Customer Satisfaction", "Operational Excellence"].map((v) => (
-              <li
-                key={v}
-                className="rounded-full border border-border bg-secondary px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-secondary-foreground"
-              >
-                {v}
-              </li>
-            ))}
+            {["Integrity", "Innovation", "Customer Satisfaction", "Operational Excellence"].map(
+              (v) => (
+                <li
+                  key={v}
+                  className="rounded-full border border-border bg-secondary px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-secondary-foreground"
+                >
+                  {v}
+                </li>
+              ),
+            )}
           </ul>
           {withCta ? (
             <Link
@@ -129,12 +154,36 @@ export function AboutSection({ withCta = true }: { withCta?: boolean }) {
 /* ----------------------------------- Why ---------------------------------- */
 
 const WHY = [
-  { icon: ShieldCheck, title: "Safety First", text: "Safety is embedded into our infrastructure, operations, and decision-making." },
-  { icon: Truck, title: "Reliable Supply", text: "Developing dependable LPG infrastructure designed for consistent energy availability." },
-  { icon: Factory, title: "Modern Infrastructure", text: "Investing in modern storage and bottling capabilities for the evolving energy market." },
-  { icon: Gauge, title: "Operational Excellence", text: "A disciplined approach to efficiency, quality, and responsible operations." },
-  { icon: Briefcase, title: "Experienced Leadership", text: "Leadership backed by extensive experience across the gas and petroleum sector." },
-  { icon: MapPinned, title: "Regional Impact", text: "Developing infrastructure that supports businesses, communities, and economic growth across Sindh and Pakistan." },
+  {
+    icon: ShieldCheck,
+    title: "Safety First",
+    text: "Safety is embedded into our infrastructure, operations, and decision-making.",
+  },
+  {
+    icon: Truck,
+    title: "Reliable Supply",
+    text: "Developing dependable LPG infrastructure designed for consistent energy availability.",
+  },
+  {
+    icon: Factory,
+    title: "Modern Infrastructure",
+    text: "Investing in modern storage and bottling capabilities for the evolving energy market.",
+  },
+  {
+    icon: Gauge,
+    title: "Operational Excellence",
+    text: "A disciplined approach to efficiency, quality, and responsible operations.",
+  },
+  {
+    icon: Briefcase,
+    title: "Experienced Leadership",
+    text: "Leadership backed by extensive experience across the gas and petroleum sector.",
+  },
+  {
+    icon: MapPinned,
+    title: "Regional Impact",
+    text: "Developing infrastructure that supports businesses, communities, and economic growth across Sindh and Pakistan.",
+  },
 ];
 
 export function WhySection() {
@@ -145,7 +194,8 @@ export function WhySection() {
           <SectionLabel index="02">Our Advantage</SectionLabel>
           <SectionHeading>Why D-GAS Energy</SectionHeading>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-            A young company with an experienced core — building energy infrastructure the way it should be built.
+            A young company with an experienced core — building energy infrastructure the way it
+            should be built.
           </p>
         </Reveal>
 
@@ -171,7 +221,11 @@ const INFRA = [
   { icon: Database, title: "Storage", text: "Modern LPG storage infrastructure." },
   { icon: PackageCheck, title: "Bottling", text: "Efficient LPG bottling operations." },
   { icon: Siren, title: "Safety Systems", text: "Risk management and emergency response focus." },
-  { icon: Network, title: "Distribution", text: "Infrastructure designed to support dependable regional supply." },
+  {
+    icon: Network,
+    title: "Distribution",
+    text: "Infrastructure designed to support dependable regional supply.",
+  },
 ];
 
 export function InfrastructureSection({ withCta = true }: { withCta?: boolean }) {
@@ -187,13 +241,14 @@ export function InfrastructureSection({ withCta = true }: { withCta?: boolean })
             </p>
             <div className="mt-6 space-y-5 text-base leading-relaxed text-muted-foreground">
               <p>
-                Data Energy is developing a modern LPG Storage and Bottling Plant with a designed capacity of 100 Metric
-                Tons. The facility is being planned around controlled storage, efficient bottling, structured safety
-                systems and dependable onward distribution.
+                Data Energy is developing a modern LPG Storage and Bottling Plant with a designed
+                capacity of 100 Metric Tons. The facility is being planned around controlled
+                storage, efficient bottling, structured safety systems and dependable onward
+                distribution.
               </p>
               <p>
-                Every element of the plant is being developed with quality and operational discipline as the starting
-                point — not as an afterthought.
+                Every element of the plant is being developed with quality and operational
+                discipline as the starting point — not as an afterthought.
               </p>
             </div>
             {withCta ? (
@@ -243,11 +298,31 @@ export function InfrastructureSection({ withCta = true }: { withCta?: boolean })
 /* ---------------------------------- Safety --------------------------------- */
 
 const SAFETY = [
-  { icon: ShieldCheck, title: "Risk Management", text: "Structured systems designed to identify and manage operational risks." },
-  { icon: Siren, title: "Emergency Preparedness", text: "Clear emergency response principles and procedures." },
-  { icon: HardHat, title: "Workforce Safety", text: "Protecting employees through responsible operational practices." },
-  { icon: Users, title: "Community Protection", text: "Operating with consideration for surrounding communities." },
-  { icon: Leaf, title: "Environmental Responsibility", text: "Responsible energy infrastructure development." },
+  {
+    icon: ShieldCheck,
+    title: "Risk Management",
+    text: "Structured systems designed to identify and manage operational risks.",
+  },
+  {
+    icon: Siren,
+    title: "Emergency Preparedness",
+    text: "Clear emergency response principles and procedures.",
+  },
+  {
+    icon: HardHat,
+    title: "Workforce Safety",
+    text: "Protecting employees through responsible operational practices.",
+  },
+  {
+    icon: Users,
+    title: "Community Protection",
+    text: "Operating with consideration for surrounding communities.",
+  },
+  {
+    icon: Leaf,
+    title: "Environmental Responsibility",
+    text: "Responsible energy infrastructure development.",
+  },
 ];
 
 export function SafetySection() {
@@ -260,11 +335,13 @@ export function SafetySection() {
             <SectionLabel index="04" tone="dark">
               Safety &amp; Quality
             </SectionLabel>
-            <SectionHeading className="text-white">Safety Isn't a Standard. It's Our Foundation.</SectionHeading>
+            <SectionHeading className="text-white">
+              Safety Isn't a Standard. It's Our Foundation.
+            </SectionHeading>
             <p className="mt-6 text-base leading-relaxed text-white/70">
-              Operational safety is a core principle of Data Energy's business. The Larkana LPG facility is being
-              developed with strong emphasis on risk management, emergency response, workforce protection, community
-              safety and responsible operations.
+              Operational safety is a core principle of Data Energy's business. The Larkana LPG
+              facility is being developed with strong emphasis on risk management, emergency
+              response, workforce protection, community safety and responsible operations.
             </p>
           </Reveal>
           <Reveal delay={120} className="overflow-hidden rounded-2xl">
@@ -326,12 +403,13 @@ export function LeadershipSection({ withCta = true }: { withCta?: boolean }) {
           <SectionHeading>Leadership Driven by Experience</SectionHeading>
           <div className="mt-6 space-y-5 text-base leading-relaxed text-muted-foreground">
             <p>
-              The strategic vision of Data Energy (Private) Limited is driven by its CEO, a seasoned industry leader
-              with 15 years of hands-on expertise in the gas and petroleum sector.
+              The strategic vision of Data Energy (Private) Limited is driven by its CEO, a seasoned
+              industry leader with 15 years of hands-on expertise in the gas and petroleum sector.
             </p>
             <p>
-              With extensive understanding of gas utilisation and the LPG industry, the CEO has experience navigating
-              complex energy markets and building efficient fuel distribution operations.
+              With extensive understanding of gas utilisation and the LPG industry, the CEO has
+              experience navigating complex energy markets and building efficient fuel distribution
+              operations.
             </p>
           </div>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2">
@@ -353,7 +431,9 @@ export function LeadershipSection({ withCta = true }: { withCta?: boolean }) {
               <p className="font-display text-2xl font-bold text-navy">
                 <Counter value={15} suffix="+" />
               </p>
-              <p className="text-xs uppercase tracking-[0.16em] text-muted-foreground">Years of industry experience</p>
+              <p className="text-xs uppercase tracking-[0.16em] text-muted-foreground">
+                Years of industry experience
+              </p>
             </div>
             {withCta ? (
               <Link
@@ -387,12 +467,15 @@ export function VisionMission() {
             <Compass className="h-8 w-8 text-primary" />
             <h3 className="mt-6 text-2xl font-bold text-navy">Our Vision</h3>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-              To become a trusted and recognized name in Pakistan's LPG and energy sector by providing safe, reliable,
-              and efficient energy solutions.
+              To become a trusted and recognized name in Pakistan's LPG and energy sector by
+              providing safe, reliable, and efficient energy solutions.
             </p>
           </Reveal>
 
-          <div className="relative flex items-center justify-center py-2 lg:w-24" aria-hidden="true">
+          <div
+            className="relative flex items-center justify-center py-2 lg:w-24"
+            aria-hidden="true"
+          >
             <span className="h-px w-24 bg-gradient-to-r from-primary/10 via-accent to-primary/10 lg:h-full lg:w-px lg:bg-gradient-to-b" />
             <span className="absolute h-2.5 w-2.5 animate-pulse rounded-full bg-accent" />
           </div>
@@ -401,8 +484,9 @@ export function VisionMission() {
             <Target className="h-8 w-8 text-accent" />
             <h3 className="mt-6 text-2xl font-bold text-navy">Our Mission</h3>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-              To develop and operate high-quality LPG infrastructure that meets industry standards, serves the energy
-              needs of our customers, and contributes to the economic development of Sindh and Pakistan.
+              To develop and operate high-quality LPG infrastructure that meets industry standards,
+              serves the energy needs of our customers, and contributes to the economic development
+              of Sindh and Pakistan.
             </p>
           </Reveal>
         </div>
@@ -414,12 +498,36 @@ export function VisionMission() {
 /* ---------------------------------- Values --------------------------------- */
 
 const VALUES = [
-  { icon: Scale, title: "Integrity", text: "Building trust through transparency and responsible business practices." },
-  { icon: ShieldCheck, title: "Safety", text: "Protecting people, infrastructure, communities, and the environment." },
-  { icon: Gauge, title: "Reliability", text: "Delivering dependable energy infrastructure and operational performance." },
-  { icon: Lightbulb, title: "Innovation", text: "Embracing better technologies, processes, and energy solutions." },
-  { icon: Award, title: "Excellence", text: "Maintaining high standards across every aspect of operations." },
-  { icon: HeartHandshake, title: "Responsibility", text: "Growing with respect for society, the environment, and Pakistan's future." },
+  {
+    icon: Scale,
+    title: "Integrity",
+    text: "Building trust through transparency and responsible business practices.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Safety",
+    text: "Protecting people, infrastructure, communities, and the environment.",
+  },
+  {
+    icon: Gauge,
+    title: "Reliability",
+    text: "Delivering dependable energy infrastructure and operational performance.",
+  },
+  {
+    icon: Lightbulb,
+    title: "Innovation",
+    text: "Embracing better technologies, processes, and energy solutions.",
+  },
+  {
+    icon: Award,
+    title: "Excellence",
+    text: "Maintaining high standards across every aspect of operations.",
+  },
+  {
+    icon: HeartHandshake,
+    title: "Responsibility",
+    text: "Growing with respect for society, the environment, and Pakistan's future.",
+  },
 ];
 
 export function ValuesSection() {
@@ -433,8 +541,16 @@ export function ValuesSection() {
 
         <ul className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {VALUES.map((v, i) => (
-            <Reveal as="li" key={v.title} delay={i * 60} className="group bg-card p-9 transition-colors hover:bg-secondary">
-              <v.icon className="h-7 w-7 text-primary transition-colors group-hover:text-accent" strokeWidth={1.4} />
+            <Reveal
+              as="li"
+              key={v.title}
+              delay={i * 60}
+              className="group bg-card p-9 transition-colors hover:bg-secondary"
+            >
+              <v.icon
+                className="h-7 w-7 text-primary transition-colors group-hover:text-accent"
+                strokeWidth={1.4}
+              />
               <h3 className="mt-6 text-lg font-semibold text-navy">{v.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{v.text}</p>
             </Reveal>
@@ -465,15 +581,24 @@ export function SustainabilitySection({ withCta = true }: { withCta?: boolean })
           <SectionLabel index="08">Sustainability</SectionLabel>
           <SectionHeading>Responsible Energy for a Sustainable Future</SectionHeading>
           <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-            We believe responsible growth and reliable energy belong together. Our approach to sustainability is
-            practical: build well-designed infrastructure, operate it efficiently, and respect the people and
-            environment around it.
+            We believe responsible growth and reliable energy belong together. Our approach to
+            sustainability is practical: build well-designed infrastructure, operate it efficiently,
+            and respect the people and environment around it.
           </p>
           <ul className="mt-8 space-y-4">
             {[
-              ["Responsible infrastructure", "Facilities planned around safe, well-managed operations."],
-              ["Resource efficiency", "Reducing waste through efficient processes and disciplined operations."],
-              ["Community responsibility", "Considering surrounding communities in how we plan and operate."],
+              [
+                "Responsible infrastructure",
+                "Facilities planned around safe, well-managed operations.",
+              ],
+              [
+                "Resource efficiency",
+                "Reducing waste through efficient processes and disciplined operations.",
+              ],
+              [
+                "Community responsibility",
+                "Considering surrounding communities in how we plan and operate.",
+              ],
               ["Long-term growth", "Building a business designed to last, not to cut corners."],
             ].map(([t, d]) => (
               <li key={t} className="flex gap-4 border-l-2 border-accent/70 pl-4">
@@ -526,7 +651,9 @@ export function ProjectHighlight() {
               ["Status", "Under Development"],
             ].map(([k, v]) => (
               <div key={k} className="bg-card p-7">
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">{k}</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                  {k}
+                </p>
                 <p className="mt-2 font-display text-lg font-semibold text-navy">{v}</p>
               </div>
             ))}
@@ -572,7 +699,9 @@ export function JourneySection() {
                 aria-hidden="true"
               />
               <span className="absolute -left-[5px] top-1.5 h-2.5 w-2.5 rounded-full bg-accent md:left-0 md:top-[11px]" />
-              <p className="font-display text-sm font-bold uppercase tracking-[0.16em] text-primary">{year}</p>
+              <p className="font-display text-sm font-bold uppercase tracking-[0.16em] text-primary">
+                {year}
+              </p>
               <p className="mt-3 text-base leading-relaxed text-muted-foreground">{text}</p>
             </Reveal>
           ))}

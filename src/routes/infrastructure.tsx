@@ -52,7 +52,8 @@ export const Route = createFileRoute("/infrastructure")({
       { property: "og:title", content: "LPG Infrastructure | D-GAS Energy" },
       {
         property: "og:description",
-        content: "Storage, bottling, safety systems and distribution capability designed for reliability.",
+        content:
+          "Storage, bottling, safety systems and distribution capability designed for reliability.",
       },
     ],
   }),
@@ -97,7 +98,9 @@ function InfrastructurePage() {
             <dl className="mt-10 divide-y divide-border border-y border-border">
               {SPECS.map((s) => (
                 <div key={s.k} className="flex flex-wrap items-baseline justify-between gap-2 py-5">
-                  <dt className="text-sm font-medium uppercase tracking-wider text-muted-foreground">{s.k}</dt>
+                  <dt className="text-sm font-medium uppercase tracking-wider text-muted-foreground">
+                    {s.k}
+                  </dt>
                   <dd className="text-base font-semibold text-navy">{s.v}</dd>
                 </div>
               ))}

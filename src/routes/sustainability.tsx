@@ -7,10 +7,26 @@ import { CtaBand } from "@/components/site/CtaBand";
 import { Leaf, Wind, Recycle, Users2 } from "lucide-react";
 
 const AREAS = [
-  { icon: Wind, title: "Cleaner Fuel", text: "LPG burns cleaner than many traditional fuels, supporting reduced emissions for households and industry." },
-  { icon: Leaf, title: "Environmental Care", text: "Facility development planned with containment, emission control and responsible resource use in mind." },
-  { icon: Recycle, title: "Efficient Operations", text: "Minimising waste and product loss through disciplined handling, maintenance and process control." },
-  { icon: Users2, title: "Community Impact", text: "Local employment, skills development and dependable energy access for the communities we operate in." },
+  {
+    icon: Wind,
+    title: "Cleaner Fuel",
+    text: "LPG burns cleaner than many traditional fuels, supporting reduced emissions for households and industry.",
+  },
+  {
+    icon: Leaf,
+    title: "Environmental Care",
+    text: "Facility development planned with containment, emission control and responsible resource use in mind.",
+  },
+  {
+    icon: Recycle,
+    title: "Efficient Operations",
+    text: "Minimising waste and product loss through disciplined handling, maintenance and process control.",
+  },
+  {
+    icon: Users2,
+    title: "Community Impact",
+    text: "Local employment, skills development and dependable energy access for the communities we operate in.",
+  },
 ];
 
 export const Route = createFileRoute("/sustainability")({

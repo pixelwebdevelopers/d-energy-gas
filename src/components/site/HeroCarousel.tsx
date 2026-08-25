@@ -1,6 +1,14 @@
 import { Link } from "@tanstack/react-router";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowRight, ChevronLeft, ChevronRight, ShieldCheck, Factory, Truck, Flame } from "lucide-react";
+import {
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  ShieldCheck,
+  Factory,
+  Truck,
+  Flame,
+} from "lucide-react";
 import { cn } from "@/lib/utils";
 
 import slide1 from "@/assets/hero-slide-1.jpg";
@@ -73,12 +81,9 @@ export function HeroCarousel() {
   const [paused, setPaused] = useState(false);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
-  const goTo = useCallback(
-    (index: number) => {
-      setActive((index + SLIDES.length) % SLIDES.length);
-    },
-    [],
-  );
+  const goTo = useCallback((index: number) => {
+    setActive((index + SLIDES.length) % SLIDES.length);
+  }, []);
 
   const next = useCallback(() => goTo(active + 1), [active, goTo]);
   const prev = useCallback(() => goTo(active - 1), [active, goTo]);

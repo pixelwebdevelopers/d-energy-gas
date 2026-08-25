@@ -124,9 +124,7 @@ function PrivacyPage() {
                     </p>
                   ))}
                 </div>
-                {i < SECTIONS.length - 1 && (
-                  <div className="mt-12 h-px bg-border" />
-                )}
+                {i < SECTIONS.length - 1 && <div className="mt-12 h-px bg-border" />}
               </Reveal>
             ))}
           </div>

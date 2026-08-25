@@ -7,7 +7,7 @@ const SECTIONS = [
   {
     title: "Acceptance of Terms",
     content: [
-      "By accessing and using the D-GAS Energy website (\"the Site\"), you acknowledge that you have read, understood, and agree to be bound by these Terms & Conditions. If you do not agree with any part of these terms, please do not use the Site.",
+      'By accessing and using the D-GAS Energy website ("the Site"), you acknowledge that you have read, understood, and agree to be bound by these Terms & Conditions. If you do not agree with any part of these terms, please do not use the Site.',
       "Data Energy (Private) Limited reserves the right to modify these Terms & Conditions at any time. Continued use of the Site after changes are posted constitutes acceptance of the updated terms.",
     ],
   },
@@ -118,9 +118,7 @@ function TermsPage() {
                     </p>
                   ))}
                 </div>
-                {i < SECTIONS.length - 1 && (
-                  <div className="mt-12 h-px bg-border" />
-                )}
+                {i < SECTIONS.length - 1 && <div className="mt-12 h-px bg-border" />}
               </Reveal>
             ))}
           </div>

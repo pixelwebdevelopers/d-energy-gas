@@ -1,6 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero } from "@/components/site/PageHero";
-import { AboutSection, VisionMission, ValuesSection, JourneySection, WhySection } from "@/components/site/sections";
+import {
+  AboutSection,
+  VisionMission,
+  ValuesSection,
+  JourneySection,
+  WhySection,
+} from "@/components/site/sections";
 import { CtaBand } from "@/components/site/CtaBand";
 
 export const Route = createFileRoute("/about")({

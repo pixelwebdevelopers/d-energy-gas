@@ -103,7 +103,10 @@ export function Header({ overHero = false }: { overHero?: boolean }) {
         )}
       >
         <div className="min-h-0">
-          <nav className="container-x flex max-h-[75vh] flex-col gap-1 overflow-y-auto py-4" aria-label="Mobile">
+          <nav
+            className="container-x flex max-h-[75vh] flex-col gap-1 overflow-y-auto py-4"
+            aria-label="Mobile"
+          >
             {NAV_LINKS.map((item) => (
               <Link
                 key={item.to}

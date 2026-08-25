@@ -9,7 +9,10 @@ const CONTACT_INFO = [
   {
     icon: MapPin,
     title: "Office Address",
-    lines: ["C.S No: 1466/2-B 1st floor Akbar Shopping centre,", "Resham Gali Larkana, Sindh, Pakistan"],
+    lines: [
+      "C.S No: 1466/2-B 1st floor Akbar Shopping centre,",
+      "Resham Gali Larkana, Sindh, Pakistan",
+    ],
   },
   {
     icon: Mail,
@@ -40,7 +43,8 @@ export const Route = createFileRoute("/contact")({
       { property: "og:title", content: "Contact Us | D-Energy Gas" },
       {
         property: "og:description",
-        content: "Reach out to our team for LPG supply enquiries, partnerships and career opportunities.",
+        content:
+          "Reach out to our team for LPG supply enquiries, partnerships and career opportunities.",
       },
     ],
   }),
@@ -93,8 +97,8 @@ function ContactPage() {
             <SectionLabel index="01">Send a Message</SectionLabel>
             <SectionHeading>Get in Touch</SectionHeading>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-              Fill in the form and our team will get back to you within 2 business days. For urgent matters,
-              please contact us directly by phone.
+              Fill in the form and our team will get back to you within 2 business days. For urgent
+              matters, please contact us directly by phone.
             </p>
 
             {submitted ? (
@@ -104,14 +108,18 @@ function ContactPage() {
                 </div>
                 <h3 className="mt-5 text-lg font-semibold text-navy">Message Sent</h3>
                 <p className="mx-auto mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
-                  Thank you for reaching out. We'll review your message and respond within 2 business days.
+                  Thank you for reaching out. We'll review your message and respond within 2
+                  business days.
                 </p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="mt-10 space-y-5">
                 <div className="grid gap-5 sm:grid-cols-2">
                   <div>
-                    <label htmlFor="contact-name" className="mb-1.5 block text-sm font-medium text-foreground">
+                    <label
+                      htmlFor="contact-name"
+                      className="mb-1.5 block text-sm font-medium text-foreground"
+                    >
                       Full Name
                     </label>
                     <input
@@ -123,7 +131,10 @@ function ContactPage() {
                     />
                   </div>
                   <div>
-                    <label htmlFor="contact-email" className="mb-1.5 block text-sm font-medium text-foreground">
+                    <label
+                      htmlFor="contact-email"
+                      className="mb-1.5 block text-sm font-medium text-foreground"
+                    >
                       Email Address
                     </label>
                     <input
@@ -136,7 +147,10 @@ function ContactPage() {
                   </div>
                 </div>
                 <div>
-                  <label htmlFor="contact-subject" className="mb-1.5 block text-sm font-medium text-foreground">
+                  <label
+                    htmlFor="contact-subject"
+                    className="mb-1.5 block text-sm font-medium text-foreground"
+                  >
                     Subject
                   </label>
                   <select
@@ -158,7 +172,10 @@ function ContactPage() {
                   </select>
                 </div>
                 <div>
-                  <label htmlFor="contact-message" className="mb-1.5 block text-sm font-medium text-foreground">
+                  <label
+                    htmlFor="contact-message"
+                    className="mb-1.5 block text-sm font-medium text-foreground"
+                  >
                     Message
                   </label>
                   <textarea
@@ -185,8 +202,8 @@ function ContactPage() {
             <SectionLabel index="02">Our Location</SectionLabel>
             <SectionHeading>Where to Find Us</SectionHeading>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-              Our LPG Storage and Bottling Plant is being developed in Larkana, Sindh — a strategic location
-              for serving the energy needs of the region.
+              Our LPG Storage and Bottling Plant is being developed in Larkana, Sindh — a strategic
+              location for serving the energy needs of the region.
             </p>
             <div className="mt-8 overflow-hidden rounded-2xl border border-border">
               <div className="surface-navy relative flex aspect-[4/3] items-center justify-center">
@@ -201,13 +218,15 @@ function ContactPage() {
                 <div>
                   <p className="text-sm font-semibold text-navy">Corporate Head Office</p>
                   <p className="mt-1 text-sm text-muted-foreground">
-                    C.S No: 1466/2-B 1st floor Akbar Shopping centre, Resham Gali Larkana, Sindh, Pakistan
+                    C.S No: 1466/2-B 1st floor Akbar Shopping centre, Resham Gali Larkana, Sindh,
+                    Pakistan
                   </p>
                 </div>
                 <div className="border-t border-border pt-4">
                   <p className="text-sm font-semibold text-navy">LPG Storage & Bottling Plant</p>
                   <p className="mt-1 text-sm text-muted-foreground">
-                    Deh Bunguldero, N55 Larkana Ratodero Road, Indus Highway Larkana, Sindh, Pakistan
+                    Deh Bunguldero, N55 Larkana Ratodero Road, Indus Highway Larkana, Sindh,
+                    Pakistan
                   </p>
                 </div>
               </div>

@@ -29,8 +29,12 @@ export function PageHero({
           <span className="rule-accent" />
           {eyebrow}
         </p>
-        <h1 className="mt-6 text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-6xl">{title}</h1>
-        {description ? <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/70">{description}</p> : null}
+        <h1 className="mt-6 text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-6xl">
+          {title}
+        </h1>
+        {description ? (
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/70">{description}</p>
+        ) : null}
         {children}
       </div>
     </section>

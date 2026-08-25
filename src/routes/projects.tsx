@@ -78,8 +78,8 @@ function ProjectsPage() {
             <SectionLabel index="02">Development Phases</SectionLabel>
             <SectionHeading>From Blueprint to Operations</SectionHeading>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-              The Larkana LPG plant is progressing through a disciplined development process — each phase
-              built on the completion of the one before it.
+              The Larkana LPG plant is progressing through a disciplined development process — each
+              phase built on the completion of the one before it.
             </p>
           </Reveal>
 
@@ -119,7 +119,9 @@ function ProjectsPage() {
             <dl className="mt-10 divide-y divide-border border-y border-border">
               {SCOPE.map((s) => (
                 <div key={s.k} className="flex flex-wrap items-baseline justify-between gap-2 py-5">
-                  <dt className="text-sm font-medium uppercase tracking-wider text-muted-foreground">{s.k}</dt>
+                  <dt className="text-sm font-medium uppercase tracking-wider text-muted-foreground">
+                    {s.k}
+                  </dt>
                   <dd className="text-base font-semibold text-navy">{s.v}</dd>
                 </div>
               ))}
@@ -131,12 +133,13 @@ function ProjectsPage() {
             <SectionHeading>Built Right from Day One</SectionHeading>
             <div className="mt-6 space-y-5 text-base leading-relaxed text-muted-foreground">
               <p>
-                Every aspect of the Larkana project is being developed with careful attention to quality,
-                safety and operational efficiency. We are not cutting corners and we are not rushing.
+                Every aspect of the Larkana project is being developed with careful attention to
+                quality, safety and operational efficiency. We are not cutting corners and we are
+                not rushing.
               </p>
               <p>
-                The goal is infrastructure that operates reliably for decades — serving the region's energy
-                needs while maintaining the highest safety and environmental standards.
+                The goal is infrastructure that operates reliably for decades — serving the region's
+                energy needs while maintaining the highest safety and environmental standards.
               </p>
             </div>
             <ul className="mt-8 space-y-3">
