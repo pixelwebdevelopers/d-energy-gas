@@ -38,7 +38,7 @@ export function Header({ overHero = false }: { overHero?: boolean }) {
   return (
     <header
       className={cn(
-        "fixed inset-x-0 top-0 z-50 transition-all duration-300",
+        "fixed inset-x-0 top-0 z-50 transition-none md:transition-all md:duration-300",
         solid
           ? "border-b border-border/70 bg-background/90 backdrop-blur-xl shadow-[0_1px_20px_-12px_rgba(15,30,70,0.45)]"
           : "border-b border-white/10 bg-transparent",
@@ -48,7 +48,7 @@ export function Header({ overHero = false }: { overHero?: boolean }) {
         <Link to="/" className="flex shrink-0 items-center" aria-label="D-GAS Energy home">
           <img
             src={logo}
-            alt="D-GAS Energy — Data Energy (Private) Limited"
+            alt="D-Energy Gas — Data Energy (Private) Limited"
             width={200}
             height={58}
             className={cn("h-8 w-auto transition-all lg:h-10", solid ? "" : "brightness-0 invert")}
@@ -83,49 +83,82 @@ export function Header({ overHero = false }: { overHero?: boolean }) {
           </Link>
           <button
             type="button"
-            onClick={() => setOpen((v) => !v)}
-            aria-label={open ? "Close menu" : "Open menu"}
-            aria-expanded={open}
+            onClick={() => setOpen(true)}
+            aria-label="Open menu"
             className={cn(
               "inline-flex h-11 w-11 items-center justify-center rounded-md border transition-colors xl:hidden",
               solid ? "border-border text-foreground" : "border-white/25 text-white",
             )}
           >
-            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            <Menu className="h-5 w-5" />
           </button>
         </div>
       </div>
 
+      {/* ── Mobile Sidebar Drawer ── */}
+      {/* Backdrop overlay */}
       <div
         className={cn(
-          "grid overflow-hidden border-t border-border/60 bg-background transition-[grid-template-rows] duration-300 xl:hidden",
-          open ? "grid-rows-[1fr]" : "grid-rows-[0fr] border-transparent",
+          "fixed inset-0 z-40 bg-[#070F24]/60 backdrop-blur-sm transition-opacity duration-300 xl:hidden",
+          open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none",
         )}
+        onClick={() => setOpen(false)}
+        aria-hidden="true"
+      />
+
+      {/* Drawer Panel */}
+      <div
+        className={cn(
+          "fixed inset-y-0 right-0 z-50 flex w-full max-w-[300px] flex-col bg-background shadow-2xl transition-transform duration-300 ease-out xl:hidden",
+          open ? "translate-x-0" : "translate-x-full",
+        )}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Mobile Navigation"
       >
-        <div className="min-h-0">
-          <nav
-            className="container-x flex max-h-[75vh] flex-col gap-1 overflow-y-auto py-4"
-            aria-label="Mobile"
+        {/* Drawer Header */}
+        <div className="flex h-16 items-center justify-between border-b border-border/60 px-5">
+          <Link to="/" onClick={() => setOpen(false)} className="flex items-center">
+            <img src={logo} alt="D-Energy Gas" width={140} className="h-7 w-auto" />
+          </Link>
+          <button
+            type="button"
+            onClick={() => setOpen(false)}
+            aria-label="Close menu"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border text-foreground transition-colors hover:bg-secondary"
           >
+            <X className="h-4 w-4" />
+          </button>
+        </div>
+
+        {/* Links Area */}
+        <nav className="flex-1 overflow-y-auto px-4 py-6" aria-label="Mobile Navigation Links">
+          <ul className="space-y-1">
             {NAV_LINKS.map((item) => (
-              <Link
-                key={item.to}
-                to={item.to}
-                onClick={() => setOpen(false)}
-                activeOptions={{ exact: item.to === "/" }}
-                className="rounded-md px-3 py-3 text-base font-medium text-foreground/85 transition-colors hover:bg-secondary data-[status=active]:bg-secondary data-[status=active]:text-primary"
-              >
-                {item.label}
-              </Link>
+              <li key={item.to}>
+                <Link
+                  to={item.to}
+                  onClick={() => setOpen(false)}
+                  activeOptions={{ exact: item.to === "/" }}
+                  className="flex rounded-lg px-4 py-3.5 text-base font-semibold text-foreground/85 transition-colors hover:bg-secondary hover:text-primary data-[status=active]:bg-primary/8 data-[status=active]:text-primary"
+                >
+                  {item.label}
+                </Link>
+              </li>
             ))}
-            <Link
-              to="/contact"
-              onClick={() => setOpen(false)}
-              className="mt-2 inline-flex items-center justify-center gap-2 rounded-md bg-accent px-5 py-3 text-base font-semibold text-accent-foreground"
-            >
-              Get in Touch <ArrowRight className="h-4 w-4" />
-            </Link>
-          </nav>
+          </ul>
+        </nav>
+
+        {/* CTA Footer */}
+        <div className="border-t border-border/60 p-5">
+          <Link
+            to="/contact"
+            onClick={() => setOpen(false)}
+            className="group flex w-full items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3.5 text-base font-semibold text-accent-foreground shadow-[0_4px_12px_rgba(220,38,38,0.2)] transition-all hover:brightness-110"
+          >
+            Get in Touch
+            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+          </Link>
         </div>
       </div>
     </header>
